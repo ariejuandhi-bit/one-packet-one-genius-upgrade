@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "bounty": "u-bryanphan-one-packet-one-genius-upgrade-2ed9c040",
+  "agent": "muse-spark",
+  "run": {
+    "command": "python3 main.py",
+    "network": false,
+    "timeoutSeconds": 60
+  }
+}
+
+
+
+
+
+
+
+
+
+
